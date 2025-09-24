@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+* {
+  font-family: Inter;
+  box-sizing: border-box;
+}
+
+#root {
+  background-color: var(--color-base-200);
+}
+
+.progressCard {
+  background:
+    url(/src/assets/vector1.png), url(/src/assets/vector3.png),
+    linear-gradient(90deg, #632ee3, #9f62f2);
+  background-repeat: no-repeat;
+  background-position: left, right;
+}
+.resolvedCard {
+  background:
+    url(/src/assets/vector1.png), url(/src/assets/vector3.png),
+    linear-gradient(90deg, #54cf68, #00827a);
+  background-repeat: no-repeat;
+  background-position: left, right;
+}
+.section {
+  max-width: 1300px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.footerContainer p {
+  cursor: pointer;
+}
+
+@media screen and (max-width: 576px) {
+  .section {
+    margin-right: 20px;
+    margin-left: 20px;
+  }
+}

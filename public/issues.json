@@ -1,0 +1,128 @@
+[
+  {
+    "id": "1001",
+    "title": "Login Issues - Can't Access Account",
+    "description": "Customer is unable to log in to their account. They've tried resetting their password multiple times but still can't access it.",
+    "customer": "John Smith",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "15/01/2024"
+  },
+  {
+    "id": "1002",
+    "title": "Payment Gateway Error",
+    "description": "Customer receiving 'card declined' error despite having sufficient funds. Issue persists across different cards and browsers.",
+    "customer": "Jane Doe",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "16/01/2024"
+  },
+  {
+    "id": "1003",
+    "title": "Feature Request: Dark Mode",
+    "description": "User requesting a dark mode option for the application to reduce eye strain during nighttime use.",
+    "customer": "Peter Jones",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "17/01/2024"
+  },
+  {
+    "id": "1004",
+    "title": "Profile Picture Upload Bug",
+    "description": "When trying to upload a profile picture, the image fails to save and an error message appears. User has tried multiple image formats.",
+    "customer": "Sarah Wilson",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "18/01/2024"
+  },
+  {
+    "id": "1005",
+    "title": "Incorrect Order Total",
+    "description": "Customer was charged a different amount than what was displayed at checkout. Issue with discount code not applying correctly.",
+    "customer": "Michael Brown",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "18/01/2024"
+  },
+  {
+    "id": "1006",
+    "title": "Subscription Cancellation Problem",
+    "description": "Customer attempted to cancel their subscription but the account remains active and they are still being billed.",
+    "customer": "Emily Davis",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "19/01/2024"
+  },
+  {
+    "id": "1007",
+    "title": "Typo in Email Template",
+    "description": "Noticed a spelling error in the welcome email sent to new users. Please correct the 'welome' to 'welcome'.",
+    "customer": "Admin",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "20/01/2024"
+  },
+  {
+    "id": "1008",
+    "title": "Broken Link in Help Center",
+    "description": "The 'How to Reset Your Password' article in the help center links to an old, broken page. Needs to be updated.",
+    "customer": "Alex Johnson",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "20/01/2024"
+  },
+  {
+    "id": "1009",
+    "title": "Missing Purchase History",
+    "description": "Customer reports that their purchase history from the last 6 months is not showing up in their account dashboard.",
+    "customer": "Chris Lee",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "21/01/2024"
+  },
+  {
+    "id": "1010",
+    "title": "Mobile App Crashing",
+    "description": "User's mobile app crashes consistently when they try to open the settings menu on iOS version 17.2.",
+    "customer": "Jessica Martinez",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "22/01/2024"
+  },
+  {
+    "id": "1011",
+    "title": "Slow Page Load Times",
+    "description": "User experiencing very slow load times on the product catalog page, especially when filtering results.",
+    "customer": "Daniel White",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "22/01/2024"
+  },
+  {
+    "id": "1012",
+    "title": "Account Deletion Request",
+    "description": "Customer is requesting that their account and all associated data be permanently deleted.",
+    "customer": "Olivia Taylor",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "23/01/2024"
+  },
+  {
+    "id": "1013",
+    "title": "Image Rendering Issue",
+    "description": "Product images are not loading correctly on the website. Some show a broken image icon while others appear distorted.",
+    "customer": "Ben Foster",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "23/01/2024"
+  },
+  {
+    "id": "1014",
+    "title": "Unexpected Email Notifications",
+    "description": "User is receiving email notifications for activity on an account they no longer use, despite unsubscribing.",
+    "customer": "Sophie King",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "24/01/2024"
+  }
+]
